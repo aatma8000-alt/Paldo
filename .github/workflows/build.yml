@@ -30,10 +30,10 @@ jobs:
           flutter pub get
 
       - name: Build APK
-        run: flutter build apk --release
+        run: flutter build apk --debug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: paldo-release-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          name: paldo-debug-apk
+          path: build/app/outputs/flutter-apk/app-debug.apk
